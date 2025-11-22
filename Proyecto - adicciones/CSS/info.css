@@ -1,0 +1,77 @@
+body {
+  background: radial-gradient(circle, #fa4a1e 20%, #291515 80%);
+  color: #ddd;
+  font-family: Arial, sans-serif;
+}
+
+h1, h2, h3 {
+  color: #ec3333;
+  font-weight: 700;
+  font-size: 2.5rem;
+  text-shadow: 0 0 10px rgb(97, 46, 46);
+  letter-spacing: 2px;
+}
+
+.container {
+  max-width: 900px;
+}
+
+ul li {
+  margin-bottom: 10px;
+}
+
+.navbar-brand {
+  font-size: 1.8rem;
+  color: red !important;
+  font-weight: 900;
+  letter-spacing: 3px;
+  text-shadow: 0 0 10px red;
+}
+
+
+footer {
+  background: #000;
+  border-top: 2px solid rgba(255,0,0,0.3);
+  padding: 40px 0;
+  margin-top: 80px;
+  box-shadow: 0 0 25px rgba(255,0,0,0.2);
+}
+
+p, li {
+  font-size: 1.1rem;
+  line-height: 1.6rem;
+}
+
+section {
+  background: rgba(0,0,0,0.35);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(255,0,0,0.15);
+}
+
+.footer {
+  background: #000;
+  padding: 60px 0 30px;
+  margin-top: 100px;
+  border-top: 2px solid rgba(255,0,0,0.3);
+  text-align: center;
+  box-shadow: 0 0 30px rgba(255,0,0,0.2);
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-bottom: 30px;
+}
+
+.footer h2 {
+  color: red;
+  letter-spacing: 4px;
+  text-shadow: 0 0 12px red;
+}
+
+
+
+
